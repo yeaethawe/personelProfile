@@ -1,0 +1,14 @@
+body{
+    color: rgb(16, 0, 46);
+    font-family: "Cursive", 'Lucida Handwriting';
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.myimage img{
+    border-radius: 50%;
+    width: 300px;
+}
+
+/*'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif*/
